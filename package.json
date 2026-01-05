@@ -1,0 +1,18 @@
+{
+	"name": "hatena-notifier-cf",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev --test-scheduled",
+		"start": "wrangler dev --test-scheduled",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"typescript": "^5.9.3",
+		"wrangler": "^4.54.0"
+	},
+	"dependencies": {
+		"fast-xml-parser": "^5.3.3"
+	}
+}
